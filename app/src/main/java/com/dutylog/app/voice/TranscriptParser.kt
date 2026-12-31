@@ -61,6 +61,7 @@ object TranscriptParser {
             when (marker.kind) {
                 TaskKind.COMPLETED -> if (completed.isEmpty()) completed = value
                 TaskKind.OPEN -> if (open.isEmpty()) open = value
+                TaskKind.SITE -> Unit
             }
         }
         return completed to open
